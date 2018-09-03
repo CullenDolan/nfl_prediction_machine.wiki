@@ -22,6 +22,8 @@ https://www.facebook.com/MchenryVfwPost4600/
 https://www.facebook.com/pg/collinsville.vfw/posts/?ref=page_internal
 https://www.facebook.com/CorkandKerryChicago/
 
+https://math.stackexchange.com/questions/1163347/odds-of-winning-a-two-part-drawing
+
 ### Problem Statement Considerations
 What is the probability of winning each week?
 What is the probability as more people join the raffle?
