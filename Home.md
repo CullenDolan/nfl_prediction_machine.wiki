@@ -27,3 +27,5 @@ What is the probability of winning each week?
 What is the probability as more people join the raffle?
 How many tickets do you have to buy to increase your odds?
 Can I set up a simulation of the game with an input of variables (number of contestants, week of the contest, placement of the Queen of Hearts)
+
+###What data should (can) I collect?
