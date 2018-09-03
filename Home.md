@@ -15,8 +15,15 @@ I will pull the rules directly from a Chicago Tribune Article
 "The Queen of Hearts game board typically consists of a deck of 52 cards plus two jokers. Each card is hidden in an envelope with a number, one through 54. Players buy raffle tickets, typically for about $1 each, and give each ticket a number they guess corresponds with the envelope that holds the queen of hearts. If their ticket is drawn and they guessed right, they win the jackpot. If no one finds the queen, the game continues, and the pot keeps growing until the next drawing a week later. Jackpots are typically shared with the benefiting charity."
 
 ### Data Gathering
-The McNally's Bar on the southside of Chicago posted results of their ongoing raffle. Not exactly easy to pull together the data but this manual gathering would work
+Not exactly easy, but most places post some version of results to facebook pages. It would be cool to webscrape but givien my limited knowledge it may take longer. Although setting up a weekly request to pull and clean the data would make it very easy to increase my data sett as the weeks go on.(https://developers.facebook.com/docs/graph-api) Just in case i want to trying scraping
+
 https://www.facebook.com/mcnallyschicago/
 https://www.facebook.com/MchenryVfwPost4600/
 https://www.facebook.com/pg/collinsville.vfw/posts/?ref=page_internal
 https://www.facebook.com/CorkandKerryChicago/
+
+### Problem Statement Considerations
+What is the probability of winning each week?
+What is the probability as more people join the raffle?
+How many tickets do you have to buy to increase your odds?
+Can I set up a simulation of the game with an input of variables (number of contestants, week of the contest, placement of the Queen of Hearts)
