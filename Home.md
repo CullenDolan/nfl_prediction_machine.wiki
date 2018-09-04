@@ -2,9 +2,11 @@ Welcome to the chipy_project wiki!
 # Blog 1
 ## What do I want to accomplish by doing this program?
 For the past year, I have been very interested in data science, analytics, Python, and any other buzzword you can think of related to the field. My end goal is to gain this experience and apply this knowledge to my current job, or find a new job that will allow me to use these skills. After what feels like a long time working in my current role, I found myself most interested in using data to solve problems. So I will consider this a success if i complete the following:
+* build momentum to sustain the skill and interest in improving my skills after the program is over
 * follow through with a full project
-* ...
-
+* apply some knowledge in Python
+* come in the top 10 and present
+* follow through with the classes
 
 ## What is my project?
 ### Background
@@ -29,10 +31,15 @@ What is the probability of winning each week?
 What is the probability as more people join the raffle?
 How many tickets do you have to buy to increase your odds?
 Can I set up a simulation of the game with an input of variables (number of contestants, week of the contest, placement of the Queen of Hearts)
+graphs showing how the likelihood of finding the queen increases as weeks and numbers of users goes up
+None of this has anything to do with prediction it is mostly random
 
-###What data should (can) I collect?
+
+### What data should (can) I collect?
 * weeks a game has gone on
 * if price increase is known and price of tickets , calculate number of people
 * how long until person wins
 * cards that are picked / weekly posting
+* data I may not have - what spots everyone is picking, exactly how many people played on a given week, where the Q is, 
+
 
