@@ -31,3 +31,8 @@ How many tickets do you have to buy to increase your odds?
 Can I set up a simulation of the game with an input of variables (number of contestants, week of the contest, placement of the Queen of Hearts)
 
 ###What data should (can) I collect?
+* weeks a game has gone on
+* if price increase is known and price of tickets , calculate number of people
+* how long until person wins
+* cards that are picked / weekly posting
+
