@@ -42,4 +42,6 @@ None of this has anything to do with prediction it is mostly random
 * cards that are picked / weekly posting
 * data I may not have - what spots everyone is picking, exactly how many people played on a given week, where the Q is, 
 
-
+Redline data prediction on the 
+chicago city data meet up - 
+getting and prepping the data
