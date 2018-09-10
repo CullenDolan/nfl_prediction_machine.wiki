@@ -14,3 +14,6 @@ The NFL is a massive business and there are many forms of gambling, from fantasy
 
 Not easy, would have to go by team and try to manually copy 
 https://www.oddsshark.com/nfl/database
+
+### Key Variable
+QBR, wins, losses, points to date, location, weather, week of the season, defense ppg, offense ppg, pass/run breakdown,
