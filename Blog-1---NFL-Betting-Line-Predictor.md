@@ -6,7 +6,7 @@ For the past year, I have been very interested in data science, analytics, Pytho
 * come in the top 10 and present
 
 ##Problem Statement
-Can I predict if an NFL game will score more or less points than the line that Vegas betting odds set?
+Can I predict if an NFL game will score more or less total points than the line set on gambling sites?
 
 ## What is my project?
 ### Background
