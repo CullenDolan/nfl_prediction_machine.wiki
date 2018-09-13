@@ -5,6 +5,9 @@ For the past year, I have been very interested in data science, analytics, Pytho
 * apply some knowledge in Python
 * come in the top 10 and present
 
+##Problem Statement
+Can I predict if an NFL game will score more or less points than the line that Vegas betting odds set?
+
 ## What is my project?
 ### Background
 The NFL is a massive business and there are many forms of gambling, from fantasy football to betting on games, and in-game betting. The NFL is also extremely well documented with lots of public data. One very specific type of 
